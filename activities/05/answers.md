@@ -5,13 +5,17 @@ Pair number: ·  Partner 1: (name, student ID, AI tool) ·  Partner 2: (name, st
 Partner 1:
 
 W1 -  The reinforced learning agent gets its own answers
+
 W2 - 0.67
+
 W3 - I would rather walk through a cliff
 
 Partner 2: 
 
 W1 -  the reinforcement learning agent gets feedback based on its answer.
+
 W2 - 0.5
+
 W3 - walk next to the cliff if it means it is the shortest path since the chance of slipping is only 10%
             
 ## Station A (Partner 1)
