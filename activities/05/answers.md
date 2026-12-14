@@ -1,6 +1,6 @@
 # Ask, Verify, Teach: Deep RL
 
-* **Pair number:2*
+* **Pair number:2**
 * **Partner 1:Neil Anthony Balbutin,** (name, student ID, AI tool)
 * **Partner 2:Vandyke M. Daminar, 2023-0360, Google Ai Studio** (name, student ID, AI tool)
 * **Partner 3 (group of 3 only):**
@@ -29,7 +29,7 @@
     * Deterministic — Right: 100, Up: 0, Left: 0, Down: 0
     * Stochastic (1) — Right: 69, Up: 31, Left: 0, Down: 0
     * Stochastic (2) — Right: 67, Up: 33, Left: 0, Down: 0
-  * **B2:** At Right π = 0.50, the arrow points to s2 = .50 and s6 = .50. Meanwhile, at Right π = 1.00, [update with what you see on Slide 11 at 1.00].
+  * **B2:** At Right π=0.50 the arrow points at s2 = .50 and s6 = .50. Meanwhile, at Right π=1.0 the arrow points at s6 = 1.
   * **B3:**
     * The value of the cell right next to the trophy = -1
     * The cell where the agent starts = -7
