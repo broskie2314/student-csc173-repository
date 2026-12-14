@@ -35,9 +35,9 @@
     * The cell where the agent starts = -7
     * -8 means it would take 8 steps to reach the trophy
 * **Verify:**
-  * #1: ✅ [copy short reason from ai-log.md]
-  * #2: ✅ [copy short reason from ai-log.md]
-  * #3: ✅ [copy short reason from ai-log.md]
+  * **#1:** ✅ Matches Slide 12 definitions of Vπ(s) & Qπ(s, a), Slide 11 3×3 grid (+10 at s9, 0.7/0.3 policy), and γ = 0.9 discount math (9.0, 7.29, 8.487 ≈ 8.49).
+  * **#2:** ✅ Correct — AI said about 70 on average (not always exactly 70), matching my B1 stochastic runs (69 and 67 Right out of 100) because each sample is random under π.
+  * **#3:** ✅ Correct — matches Slide 11 (Left and Down both have π = 0.00) and my B1 runs where Left and Down stayed at 0 every time.
 * **Summary:**
   * **Policy (π) (Slide 11):** A policy decides how the agent acts—either deterministically (always picking the exact same action) or stochastically (sampling actions according to probabilities, so counts vary from run to run around the expected average).
   * **Value Functions (Vπ vs. Qπ) (Slide 12):** Value functions predict expected future discounted reward; Vπ(s) scores a whole state under policy π, while Qπ(s, a) scores taking a specific action a in state s first and then following π.
