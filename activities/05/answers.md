@@ -1,8 +1,8 @@
 # Ask, Verify, Teach: Deep RL
 
-* **Pair number:**
-* **Partner 1:** (name, student ID, AI tool)
-* **Partner 2:** (name, student ID, AI tool)
+* **Pair number:2*
+* **Partner 1:Neil Anthony Balbutin,** (name, student ID, AI tool)
+* **Partner 2:Vandyke M. Daminar, 2023-0360, Google Ai Studio** (name, student ID, AI tool)
 * **Partner 3 (group of 3 only):**
 
 ## Warm-up (each partner, before comparing)
