@@ -20,6 +20,7 @@ Explore:
 B1 - Deterministic - Right: 100, Up: 0, Left: 0, Down: 0
      - Stochastic (1) - Right: 69, Up: 31, Left: 0, Down: 0
      - Stochastic (2) - Right: 67, Up: 33, Left: 0, Down: 0
+     
 B2 - At Right π=0.50 the arrow points at s2 = .50 and s6 = .50. Meanwhile, at Right π=0.10 the arrow points at s2 = .90 and s6 = .10.
 
 B3 - the value of the cell right next to the trophy = -1
@@ -27,6 +28,7 @@ B3 - the value of the cell right next to the trophy = -1
      - -8 means it would take 8 steps to reach the trophy
 
 Verify:
+
 Summary: 
 . Policy (7) (Slide 11): A policy decides how the agent acts-either deterministically (always picking the exact same action) or stochastically (sampling actions according to probabilities, so counts vary from run to run around the expected average).
 . Value Functions (V" vs. QTT) (Slide 12): Value functions predict expected future discounted reward; VT(s) scores a whole state under policy T, while QT(s, a) scores taking a specific action a in state s first and then following T.
