@@ -77,7 +77,7 @@ The `10` class has no row because all of its test images were dropped by the lab
 
 **Real-world test (own tabletop photo):** Bills, the old brass ₱5 and the ₱20 coin were detected correctly. New-series silver ₱5 and ₱10 coins were classified as ₱1 or missed, giving a total of ₱127 instead of the correct amount.
 
-![Failure Case](images/failure_case_new_coins.png)
+![Failure Case](images/failure_case_new_coins.jpg)
 
 ## 3. Challenges Encountered & Solutions
 | Issue | Status | Resolution |
@@ -94,8 +94,6 @@ The `10` class has no row because all of its test images were dropped by the lab
 ## 4. Next Steps (Before Final Submission)
 - [ ] Complete run 2 (640 px, repaired labels, no flips) and compare with the 416 px baseline as an ablation
 - [ ] Inspect coin-class crops to check how many new-series coins the dataset contains
-- [ ] Photograph and label 30–50 tabletop scenes of new-series ₱1/₱5/₱10 (both ₱5 versions) and merge them into training
-- [ ] Label ~20 own photos as a held-out real-world test set and report its mAP next to the dataset test set
 - [ ] Optional: benchmark YOLO11n against YOLOv8n (mAP, speed, parameters)
 - [ ] Finalize the peso auto-counter and Gradio webcam demo
 - [ ] Record 5-min demo video
