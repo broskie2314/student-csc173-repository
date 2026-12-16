@@ -13,11 +13,11 @@ Small retail vendors (*sari-sari* stores), market cashiers, and everyday commute
 - Implement a complete, reproducible PyTorch/Ultralytics pipeline covering dataset acquisition, preprocessing, augmentation, model training, validation, and quantitative evaluation (mAP@0.5, F1-score, confusion matrix, and end-to-end counting accuracy on multi-currency tabletop test scenes).
 
 ## 4. Dataset Plan
-- **Source:** *Philippine Currency Dataset (Peso)* on Roboflow Universe (`https://universe.roboflow.com/school-projects-d413v/philippine-currency-dataset-peso`) — **1,089 annotated images** in YOLOv8 object detection format covering both coins and banknotes. Optionally supplemented with *Philippine-Coins* (`https://universe.roboflow.com/syd-81gth/philippine-coins`, 1,365 images including New/Old coin variants and the ₱20 coin) and ~50 self-captured multi-item tabletop photos for end-to-end total-sum testing.
-- **Classes:** 9 primary Philippine Peso denominations:
-  - *Coins:* `1-peso-coin`, `5-peso-coin`, `10-peso-coin` *(plus optional `20-peso-coin` if supplemented)*
-  - *Banknotes:* `20-peso-bill`, `50-peso-bill`, `100-peso-bill`, `200-peso-bill`, `500-peso-bill`, `1000-peso-bill`
-- **Acquisition:** Programmatic download directly into Google Colab in YOLOv8 `.txt` format via the official `roboflow` Python SDK, structured into training, validation, and test splits at `640x640` input resolution.
+- **Source:** *Philippine Currency Detection (v2)* on Roboflow Universe (`https://universe.roboflow.com/cj-santos-e0nrn/philippine-currency-detection/dataset/2`) by Cj Santos (CC BY 4.0) — **6,055 YOLOv8-annotated images** (generated from 2,413 original images; split into 5,463 training / 351 validation / 241 test images), supplemented with self-captured multi-item tabletop photos for real-world total-sum evaluation.
+- **Classes:** 10 Philippine Peso denominations:
+  - *Coins (4):* `1`, `5`, `10`, `20-coin` *(covering both old and new coin series per denomination)*
+  - *Banknotes (6):* `20`, `50`, `100`, `200`, `500`, `1000`
+- **Acquisition:** Programmatic download directly into Google Colab in YOLOv8 `.txt` format via the official `roboflow` Python SDK (`cj-santos-e0nrn/philippine-currency-detection`, version 2), with automated path normalization (`data_fixed.yaml`) and evaluation at `416x416` (native dataset size) and `640x640` input resolutions.
 
 ## 5. Technical Approach
 - **Architecture Sketch:**
