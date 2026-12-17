@@ -32,7 +32,7 @@
 | Val | 52 | 46 | 47 | 40 | 31 | 35 | 42 | 62 | 33 | 34 |
 | Test | 31 | 32 | 26 | 23 | 21 | 24 | 40 | 41 | 29 | 20 |
 
-![Class Distribution](images/labels.png)
+![Class Distribution](images/labels.jpg)
 
 **Sample data preview:**
 ![Dataset Sample](images/val_batch0_labels.jpg)
